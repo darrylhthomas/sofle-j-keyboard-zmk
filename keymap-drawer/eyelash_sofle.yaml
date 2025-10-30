@@ -54,7 +54,7 @@ layers:
   - {t: /, s: '?'}
   - $$mdi:apple-keyboard-shift$$
   - $$mdi:volume-off$$
-  - '&vo'
+  - {t: HOME, h: '&vo'}
   - {t: END, h: layer3}
   - $$mdi:apple-keyboard-command$$
   - {t: '$$mdi:backspace$$', h: '$$mdi:apple-keyboard-control$$'}
